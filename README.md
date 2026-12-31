@@ -140,3 +140,5 @@ repositories.
 - https://github.com/blupants/blupants
 
 [Robo Manuals](https://robomanuals.com)
+
+[BrickBot Study Archive](https://sivochka.com/lego-catalog/en/): free catalog of 582 PDF building guides for WeDo 2.0, most with a ready block program
